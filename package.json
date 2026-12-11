@@ -1,0 +1,33 @@
+{
+  "name": "orders-api-lab",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+    "packageManager": "bun@1.4.5",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "start": "node dist/server.js",
+    "typecheck": "bun check",
+    "lint": "bunx biome lint --write",
+    "format": "bunx biome format --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/bun": "latest",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/swagger": "^9.10.0",
+    "@scalar/fastify-api-reference": "^1.88.0",
+    "fastify": "^5.12.9",
+    "fastify-type-provider-zod": "^7.0.0",
+    "zod": "^4.6.7"
+  }
+}
